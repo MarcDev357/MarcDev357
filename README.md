@@ -24,9 +24,9 @@ Currently expanding my GitHub portfolio by building real-world applications and 
 - Email: marcdev357@outlook.com  
 - LinkedIn: [Marcus Wiggs](https://www.linkedin.com/in/marcus-wiggs/)
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://api.boot.dev/v1/users/public/cd02af7a-78dd-4673-ba82-a68d552d5070/thumbnail" >
-</p>
+</p> -->
 
 <!--
 **MarcDev357/MarcDev357** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
