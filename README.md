@@ -1,29 +1,24 @@
-<div align="center">
-  <h1>Marcus Wiggs</h1>
-  <p><strong>Full-Stack Web Developer · Founder of Veteran Webworks</strong></p>
-  <p>Retired U.S. Army Staff Sergeant · Computer Science Student</p>
-  <p>
-    <a href="https://veteranwebworks.com/">Veteran Webworks</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/marcus-wiggs/">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="mailto:marcdev357@outlook.com">Email</a>
-  </p>
-</div>I build websites and workflow automations for small businesses through Veteran Webworks. I’m also pursuing a B.S. in Computer Science at National University, where I’m building on my web development experience and getting more practice with Java.
-Featured projects
-Foxtail Travel Website ↗
-A multi-page website for a travel business, with service pages, a blog, and inquiry forms.
+Hi, I'm Marcus
+I'm a full-stack web developer, founder of Veteran Webworks, and retired U.S. Army Staff Sergeant. I build websites and automate workflows for small businesses.
 
-React TypeScript Tailwind CSS
-Project	What I built
-Flask Task Manager	A task manager with due dates, priorities, and status filters. Python · Flask · SQLite
-My Trip Log	A travel planner with multi-step forms for trips, accommodations, and activities. C# · ASP.NET Core MVC · EF Core
-PHP & MySQL E-Commerce Site	A storefront with product listings, user accounts, a shopping cart, and an admin panel. PHP · MySQL · MVC
-Linux System Health Checker	A script that reports disk usage, memory usage, CPU load, and logged-in users. Bash · Linux
-Java Array Factory	A coursework project that finds and swaps the smallest and largest array values and calculates the sum excluding the largest. Java
+I'm also pursuing a B.S. in Computer Science at National University, where I'm building on my web development experience and getting more practice with Java.
 
-
-Tech stack
-Frontend   HTML CSS JavaScript TypeScript React Tailwind CSS
-
-Backend and databases   Python Flask PHP C# ASP.NET Core SQL
-
-Testing and deployment   Playwright Git GitHub Linux Nginx AWS EC2
+Skills
+- Frontend development with HTML, CSS, JavaScript, TypeScript, React, and Tailwind CSS
+- Backend development with Python, Flask, PHP, C#, ASP.NET Core, and SQL
+- API integration, browser testing with Playwright, and version control with Git and GitHub
+- Linux administration, Bash scripting, and deployment with Nginx and AWS EC2
+Current Focus
+- Building websites and workflow automations through Veteran Webworks
+- Strengthening my Java skills through computer science coursework
+Projects
+- Foxtail Travel Website — A React and TypeScript website for a travel business with service pages, a blog, and inquiry forms.
+- Flask Task Manager — A Python, Flask, and SQLite app for managing tasks by due date, priority, and status.
+- My Trip Log — An ASP.NET Core MVC travel planner with multi-step forms and Entity Framework Core.
+- PHP & MySQL E-Commerce Site — A storefront with product listings, user accounts, a shopping cart, and an admin panel.
+- Linux System Health Checker — A Bash script that reports disk usage, memory usage, CPU load, and logged-in users.
+- Java Array Factory — A Java coursework project that swaps the smallest and largest array values and calculates the sum excluding the largest.
+Contact Me
+- Website: Veteran Webworks
+- Email: marcdev357@outlook.com
+- LinkedIn: Marcus Wiggs
