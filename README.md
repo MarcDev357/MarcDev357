@@ -1,44 +1,29 @@
-# Hi, I'm Marcus
+<div align="center">
+  <h1>Marcus Wiggs</h1>
+  <p><strong>Full-Stack Web Developer · Founder of Veteran Webworks</strong></p>
+  <p>Retired U.S. Army Staff Sergeant · Computer Science Student</p>
+  <p>
+    <a href="https://veteranwebworks.com/">Veteran Webworks</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/marcus-wiggs/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="mailto:marcdev357@outlook.com">Email</a>
+  </p>
+</div>I build websites and workflow automations for small businesses through Veteran Webworks. I’m also pursuing a B.S. in Computer Science at National University, where I’m building on my web development experience and getting more practice with Java.
+Featured projects
+Foxtail Travel Website ↗
+A multi-page website for a travel business, with service pages, a blog, and inquiry forms.
 
-Aspiring Full Stack Developer with a strong focus on Python, API integration, Linux system administration, and Git. 
+React TypeScript Tailwind CSS
+Project	What I built
+Flask Task Manager	A task manager with due dates, priorities, and status filters. Python · Flask · SQLite
+My Trip Log	A travel planner with multi-step forms for trips, accommodations, and activities. C# · ASP.NET Core MVC · EF Core
+PHP & MySQL E-Commerce Site	A storefront with product listings, user accounts, a shopping cart, and an admin panel. PHP · MySQL · MVC
+Linux System Health Checker	A script that reports disk usage, memory usage, CPU load, and logged-in users. Bash · Linux
+Java Array Factory	A coursework project that finds and swaps the smallest and largest array values and calculates the sum excluding the largest. Java
 
-Currently expanding my GitHub portfolio by building real-world applications and automating tasks through scripting and full stack development.
 
-**Skills**  
-- Python, JavaScript, HTML, CSS, MySQL  
-- API Integration  
-- Linux and Windows System Administration  
-- Git, GitHub (SSH configuration, version control)  
-- Frontend and Backend Web Development
+Tech stack
+Frontend   HTML CSS JavaScript TypeScript React Tailwind CSS
 
-**Current Focus**  
-- Developing practical projects to improve system automation and network monitoring
-- Learning advanced scripting techniques and full stack frameworks
-- Preparing for entry-level opportunities in Full Stack Development and Software Engineering
+Backend and databases   Python Flask PHP C# ASP.NET Core SQL
 
-**Projects**  
-- [Weather Fetcher App](https://github.com/MarcDev357/weather-fetcher) — A Python script that retrieves live weather data using the OpenWeatherMap API.
-- [Bash System Health Checker](https://github.com/MarcDev/system-health-checker) - A Bash script that checks and displays key system health metrics. 
-
-**Contact Me**  
-- Email: marcdev357@outlook.com  
-- LinkedIn: [Marcus Wiggs](https://www.linkedin.com/in/marcus-wiggs/)
-
-<!-- <p align="left">
-  <img src="https://api.boot.dev/v1/users/public/cd02af7a-78dd-4673-ba82-a68d552d5070/thumbnail" >
-</p> -->
-
-<!--
-**MarcDev357/MarcDev357** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Testing and deployment   Playwright Git GitHub Linux Nginx AWS EC2
